@@ -8,7 +8,17 @@ public class BSLike : ModuleRules
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 	
-		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore" });
+		PublicDependencyModuleNames.AddRange(new string[] 
+        { 
+            "Core", "CoreUObject", "Engine",
+            "MassEntity",
+            "MassCommon",
+            "MassMovement",
+            "MassSimulation",
+            "MassSpawner",
+            "StructUtils"
+        });
+
 
 		PrivateDependencyModuleNames.AddRange(new string[] {  });
 

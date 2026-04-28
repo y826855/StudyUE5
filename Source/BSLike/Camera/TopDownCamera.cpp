@@ -60,7 +60,7 @@ AActor* ATopDownCamera::GetTarget()
 {
 	if (Target) return Target;
 
-	if (UGameManager* Manager = UGameManager::Get(this))
+	if (UGameManager* Manager = UGameManager::Get(GetWorld()))
 	{
 		Target = Manager->PlayerCharacter;
 		return Target;

@@ -59,7 +59,7 @@ void AMoveCharacter::PostInitializeComponents()
 {
 	Super::PostInitializeComponents();
 
-	if (UGameManager* Manager = UGameManager::Get(this))
+	if (UGameManager* Manager = UGameManager::Get(GetWorld()))
 	{
 		Manager->PlayerCharacter = this;	
 	}

@@ -6,7 +6,7 @@
 
 
 UCLASS()
-class ATopDownCamera : public AActor
+class BSLIKE_API ATopDownCamera : public AActor
 {
 	GENERATED_BODY()
     

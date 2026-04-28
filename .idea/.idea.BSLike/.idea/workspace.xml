@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="97922adb-31fc-412b-aa22-47bfc93223f5" name="변경" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/.idea.BSLike.dir/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Source/BSLike/Boids/FishBoidFragment.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Source/BSLike/Boids/MassFishBoidProcessor.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Source/BSLike/Boids/MassFishBoidProcessor.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/WorkSpace/NewEnvQuery.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/WorkSpace/NewEnvQuery.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/WorkSpace/NewMap.umap" beforeDir="false" afterPath="$PROJECT_DIR$/Content/WorkSpace/NewMap.umap" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/WorkSpace/NewMap_HLOD0_Instancing.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/0/0U/X6DGEZKY88NF9IP2TOPTXK.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/0/CA/3QO2BR75MUL1C4CVR5F9FW.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/0/J4/TY3U8N1619U7LPG4O2T0RD.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/0/PH/F9H64M2SZ4B90OXC59S1G6.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/0/WQ/N0R4SZPT661HFMF8N876LC.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/3X/D9YPZJ34C63SA7UB2FHQJY.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/5W/K0CLS0UC8O7P62TWEYW401.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/9O/TY6X3NI8B1QNUT40P0PQPT.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/AC/UVVQ7RJ6UVZC8CBBJQIVDC.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/DZ/0ARM2NOCD4MHF7ZW57YP5R.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/IS/5PFBKMFGKD5Y5YK6UQB3G6.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/JW/FN4458LZCVC9EY24A271H1.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/MJ/QHWUXXQWOB6ABBAAK2NS8P.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/MR/H7CBTL8LV08JJ6MJVL998W.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/NA/6WR38JP5CX53LJE4I6R1Q9.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/QO/48MAZN6NHREGJBFCE64GA8.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/UP/ASJPS2SX6PWRTWFDR928P8.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/UQ/ON9L5YCFGJHV67Z25AQW7V.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/V9/MT2P8Z1YQU3739GOS4DDZN.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/1/V9/OPD5PYFPJSZ1NEYSAW5LRB.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/2/2A/9CQ549OHOCE676XB47VQ4W.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/2/6W/XLFEEQ5WUKGSW4X25JDHB9.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/2/DV/979WICHVB5CO6CCLI9JA6R.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/2/E9/129BZYG80C8YPK3GAXY0MQ.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/2/FQ/U4BKYVMGVQOCDKJEQHJ5DY.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/2/GY/PFVQUHLA4SU1NRALCU03Z4.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/2/IK/KFTOSIHKHZDF0LK4JAZ21A.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/2/PE/B3XVQ6CPXHLM51UIJ7K9SM.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/2/Q7/XAWW2PUJL8KG1ODOTE65XR.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/2/V6/H0SVMWPNJLQASM2IWA9PHQ.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/3/92/7QKXZV3OHLPBMDVHMW9U24.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/3/AC/GC3W06I71PFGF7EYG9E1AN.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/3/BD/T07VIOOC3ADVFSTUGIKMDW.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/3/HY/MU30NW5GS8EWEIB1TZ8GGX.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/3/J1/Y9PIKVD2ZTMWOYSSPGEBRX.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/3/M0/2NRUX7JZUYCVC4N4TZUBBT.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/3/O6/CN6T5YSCKANBTCU7OOXDQB.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/3/R8/D9XNIVVECGS7TIMUJPYME9.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/3/ZZ/M7JJNRV93HT9FCYZDT0S6M.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/04/XC8S867O62O1DPEJ49T49U.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/0N/DY23YBD5LQ39LPEJEXAF6E.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/1O/OHTDAEOK6G5J9DIYP42NGW.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/1P/HDBZ0B3J4ZCC3O1SQEA6E6.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/4E/AKIWCMBDRPDJVCQSCTOW3Q.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/4G/8C9FFMMIH7K1S247G1BHFP.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/4O/WJ38BJVFWKAE9AXYF0T1G0.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/7N/MOC8DLOZ7T2R2QV77TN8HM.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/8V/3OGFY60S3D5KSGKU3KAZBR.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/A2/CBZMDQGU0EOS5UQNU4MHMS.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/CM/6NTPV57Z7CNM2YELWVP4F5.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/EQ/T6L4HXF3TIGIYF587MF459.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/GH/4ZAXFTNTNQFME16E6IWIBF.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/HF/HNVPODKL236PWB52D92HM2.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/JM/YNCND7Y3CBPIBL2W7OCHY6.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/4/QC/UWLGB0YPDLL8CF2X4CH5MG.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/5/AF/YT7ELQZ6X1DZD7R37FKQDX.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/5/BX/5YQ2Y2XACTWDB6BNUZL9IP.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/5/JJ/O5BX5OZGP1Y5U1HDN03T54.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/5/LY/UKU7Z9FO89GXUBXGZW91JL.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/6/1E/K7KV42GNYG3W42JZBZOWCQ.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/6/3X/EK2DJTB5HAR8SMUYM90H97.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/6/5L/IHELMBAP2P2Z1HMVD0OL7P.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/6/DM/VBMZ7TW93INDJNY9NHF5SH.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/6/HE/ERAJXWG0PLUZ8R8UDLKA0W.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/6/LR/N9YEUGAE9R50P8UNXSZEN4.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/6/VK/JJP8ZR5BYFWZUI717B5QAT.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/6/Y5/6RQ34I19VG8TIJFJG1UE8A.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/7/2W/3223Z33RSCKQOT78BOOPJ9.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/7/77/AYX9QE6T7SZ2E1NKWX7T03.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/7/9A/JQAHCW6IX3HY3AZGWTZ9T3.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/7/EL/C3D4BMO16LFNB53D66907J.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/7/GE/UIMGHJSRHIZV7M2H5UBY0F.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/7/LH/F1AQ6D1I1XEGGQJFRJT544.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/7/SX/6204CVTID50YRRUMRM2B4X.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/7/UT/1L9A61MJ4JFAR3HB039SU1.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/7/X4/1DYXZNNKW2CFYOEQ5EUNOW.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/7/YS/EL0GF2KNFPTZLPS4DWBXM4.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/8/0U/B06VEHF65LBKJB4Q6K060S.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/8/46/4J5P1DWI95U7MR30BSE83W.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/8/5D/SNG5UWRKPBEY5IYFJ2AFMQ.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/8/5X/7OZM1QKATG54I3NY20TKH3.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/8/9F/G7LQVCOO8FD8HW244TC5VS.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/8/J8/QGFEX24KP6XRKSPQUPN1L6.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/8/M3/488V49QGLOVXQA89NTOC6Z.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/8/OW/F6GJIV7MQUBQT7VIIISNZI.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/8/Q9/7GD424WJ57IUEQUZLNE71Y.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/8/RT/91N8TIDUC325VNT6HV76SO.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/8/S5/ULUNIVMZ9TIJEFXBGFWX40.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/9/73/S96WWD4FRBICR9SKJB41PP.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/9/LM/3WZ3N8SA10RIDSCTBPWRP9.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/9/TH/FA4YPEOM822W3C5D5B8GFG.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/9/Z9/GMX53USJOTP52MHO7T35HI.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/A/12/ZUJRL3R2LGOUFJ1OEVDO2J.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/A/D0/P8VKAZLIHHOS1PH90HY3EG.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/A/EM/DHJSOIQLSWVVZE2IOGR67F.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/A/GX/M66QE0UKS5QFWB5HID52SG.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/A/IM/K456F515V7YQXI63ANGK3N.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/A/K9/GXOPMZBTRPNKRB22DYMY1V.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/A/TW/S4CH07RBHV7YI8LBRZM3YF.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/A/WR/X2GYZ2UI9OR7AZW89FMBUD.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/A/XT/A86BHDFZJBI3LI7P0LSOWD.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/A/YV/S5AXDGNIV90T7U0SNK8E71.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/B/0Q/GS2EKWODYWABXWVF4LM7KR.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/B/1R/JWDKNMODCVLNPSXO9BQ96T.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/B/G8/H5HOMS3ZU2RYG3366SW2EH.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/B/TA/H53VNYNLW73A22N8QLPZFC.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/B/TF/17XAM4V39UGFZGJKF0EHNC.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/B/WI/IT8X2G8MK8LI8JJ5JVK5Y1.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/2B/YITFC9NDV8CFLYYK95CRSR.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/44/B5QB3UW6CXL0WNEBHA6ISB.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/4A/T2ZCGWSDFRMH5V9GW80K5X.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/5B/2T95DBM1OEX8KLC85009Q2.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/7S/NSQSH46HKRBTUF26727FQN.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/BO/EH933JD91EO678GS5WSDIF.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/EV/TNCAGONTKKU7XHV9A98S9Y.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/HD/EX76BWMJKE6LDJZPRY220H.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/MZ/ZCJIUY568Y617MQD8AB2O7.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/PH/GOKWU0YUOS1OCWVGKHFHMU.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/RK/82IN7440TPGJC0BHH7LH5E.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/VF/DGWPEJAHVSLZ8WPS9BAA3U.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/WI/JXZXM5Q8RQ41EI19L3ZCI3.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/C/YR/ILAHJKG2EOT27Q19KRZR1M.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/D/6B/KC6NYO2GXROD05BHGN2DIU.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/D/IU/UU2AU42B10O64ANW4J6FXO.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/D/O7/FT8OK9F96V11A0A3C8VARB.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/D/UO/85NCVK9BB2DKREBC6OG3AK.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/D/XQ/E6FOVU0KISSSOS6PFS1FDU.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/E/3P/R5QVK5FS43B5VKAJWLXJ5T.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/E/8Y/O08VF7NY30PH7R98IDJPPB.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/E/9O/6DJ1YJ923CZAOXI672QOV2.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/E/AU/JVKU3D9D9YBU8Q73ARMBBY.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/E/E4/ECJ5UUND1PUD2TCAM780DR.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/E/F5/053RGD7D8UOXP6DURRMPFY.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/E/FJ/GLW80ACLFUF3XA2JBXRI96.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/E/FZ/SFU7LMWCNZYW0F3P546CDB.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/E/MV/LNBSRECP7XM0BYH3UIMQW9.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/E/PF/01SVAV0SXBAQLWYQ86TWM3.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/E/W8/PREC77QB5YK2QMNOUHUGVQ.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalActors__/WorkSpace/NewMap/E/YH/48PBEI776PMTWGKVBHYDWI.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalObjects__/WorkSpace/NewMap/0/3Y/U0ZWDSLC0P09XVWT0BHE4K.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalObjects__/WorkSpace/NewMap/1/KE/7BZDTT487GZI2ULPLUTPM1.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalObjects__/WorkSpace/NewMap/1/PC/W5H3FUJ4ZCOMFAJMJ1JYVB.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalObjects__/WorkSpace/NewMap/2/E0/6FDSSSEESY0SNFI0UFXMTF.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/__ExternalObjects__/WorkSpace/NewMap/D/E0/ROSSRUY74LLPW36LP6T6ZR.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/BSLike/BSLike.Build.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Source/BSLike/BSLike.Build.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/BSLike/MyActor.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/BSLike/MyActor.h" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3CwG0XegWeKYL04Xyv0vXofDz0P" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="디폴트 작업">
+      <changelist id="97922adb-31fc-412b-aa22-47bfc93223f5" name="변경" comment="" />
+      <created>1775785720337</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1775785720337</updated>
+      <workItem from="1775785720338" duration="69000" />
+      <workItem from="1777288999163" duration="22000" />
+      <workItem from="1777289045284" duration="42000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.OperationCanceledException" breakIfHandledByOtherCode="false" displayValue="System.OperationCanceledException" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.Tasks.TaskCanceledException" breakIfHandledByOtherCode="false" displayValue="System.Threading.Tasks.TaskCanceledException" />
+          <option name="timeStamp" value="2" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

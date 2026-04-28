@@ -13,6 +13,7 @@ public class BSLike : ModuleRules
 		{
 			"Core", "CoreUObject", "Engine", "InputCore",
 			"EnhancedInput",
+			"AnimationSharing",
 		});
 		
 		PublicIncludePaths.Add(Path.Combine(ModuleDirectory, "Subsystem"));

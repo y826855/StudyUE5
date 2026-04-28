@@ -15,6 +15,11 @@ public:
 
 	UPROPERTY(BlueprintReadWrite, Category = "GameData")
 	class ATopDownCamera* TopDownCamera;
+
+	UPROPERTY(BlueprintReadWrite, Category = "GameData")
+	class AFlockManager* FlockManager;
 	
+	
+public:
 	static UGameManager* Get(const UObject* WorldContextObject);
 };

@@ -14,6 +14,9 @@ public class BSLike : ModuleRules
 			"Core", "CoreUObject", "Engine", "InputCore",
 			"EnhancedInput",
 			"AnimationSharing",
+			"Niagara",
+			"DeveloperSettings",
+			"TweenMaker",
 		});
 		
 		PublicIncludePaths.Add(Path.Combine(ModuleDirectory, "Subsystem"));

@@ -29,11 +29,11 @@ public:
 
 
 protected:
-	
+
+	UPROPERTY()
 	AActor* Target;
 	AActor* GetTarget();
 
 	void MoveToTarget();
-
-protected:
+	
 };

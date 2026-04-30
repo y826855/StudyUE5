@@ -1,6 +1,6 @@
 ﻿#include "TopDownCamera.h"
-
-#include "GameManager.h"
+#include "LevelManager.h"
+#include "BSLike/Player/MoveCharacter.h"
 #include "Camera/CameraComponent.h"
 #include "GameFramework/SpringArmComponent.h"
 
@@ -24,6 +24,7 @@ ATopDownCamera::ATopDownCamera()
 	Camera = CreateDefaultSubobject<UCameraComponent>(TEXT("Camera"));
 	Camera->SetupAttachment(SpringArm, USpringArmComponent::SocketName);
 }
+
 void ATopDownCamera::BeginPlay()
 {
 	Super::BeginPlay();
@@ -39,13 +40,14 @@ void ATopDownCamera::PostInitializeComponents()
 {
 	Super::PostInitializeComponents();
 
-	if (UGameManager* Manager = UGameManager::Get(this))
+	if (auto LM = ULevelManager::Get(this))
 	{
-		if (Manager->TopDownCamera)
-		{
-			Manager->TopDownCamera = this;
-		}
+		LM->TopDownCamera = this;
+		UE_LOG(LogTemp, Warning, TEXT("ATopDownCamera::PostInitializeComponents"));
 	}
+	else
+		UE_LOG(LogTemp, Warning, TEXT("LV MANAGER IS NONE"));
+
 }
 
 void ATopDownCamera::Tick(float DeltaTime)
@@ -60,9 +62,9 @@ AActor* ATopDownCamera::GetTarget()
 {
 	if (Target) return Target;
 
-	if (UGameManager* Manager = UGameManager::Get(GetWorld()))
+	if (auto LM = ULevelManager::Get(this))
 	{
-		Target = Manager->PlayerCharacter;
+		Target = LM->PlayerCharacter;
 		return Target;
 	}
 	

@@ -1,5 +1,5 @@
 ﻿#include "FlockManager.h"
-#include "GameManager.h"
+#include "LevelManager.h"
 
 AFlockManager::AFlockManager()
 {
@@ -15,9 +15,9 @@ void AFlockManager::PostInitializeComponents()
 {
 	Super::PostInitializeComponents();
 
-	if (auto Manager = UGameManager::Get(GetWorld()))
+	if (auto LM = ULevelManager::Get(this))
 	{
-		Manager->FlockManager = this;
+		LM->FlockManager = this;
 	}
 }
 

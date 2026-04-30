@@ -4,7 +4,7 @@
 #include "AnimationSharingCharacter.generated.h"
 
 UCLASS(Abstract)
-class BSLIKE_API AAnimationSharingCharacter : public ACharacter
+class BSLIKE_API AAnimationSharingCharacter : public APawn
 {
 	GENERATED_BODY()
 	
